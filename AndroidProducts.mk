@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_benz.mk
+    $(LOCAL_DIR)/rr_benz.mk

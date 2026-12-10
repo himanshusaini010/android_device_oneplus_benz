@@ -11,13 +11,26 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/oneplus/benz/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/rr/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_benz
+PRODUCT_NAME := rr_benz
 PRODUCT_DEVICE := benz
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
 PRODUCT_MODEL := CPH2613
+
+WITH_GMS := true
+
+RR_MAINTAINER := Himanshu
+
+TARGET_EXCLUDES_AUDIOFX := true
+
+TARGET_SUPPORTS_BLUR := true
+
+TARGET_SCREEN_WIDTH := 1080
+TARGET_SCREEN_HEIGHT := 2412
+
+TARGET_UNOFFICIAL_BUILD_ID := batman
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
