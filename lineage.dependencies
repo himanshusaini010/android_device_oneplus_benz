@@ -6,7 +6,8 @@
     "branch": "seventeen-hidl"
   },
   {
-    "repository": "inferno0230/android_packages_apps_OplusParts",
+    "repository": "himanshusaini010/android_packages_apps_OplusParts",
+    "branch": "seventeen",
     "target_path": "packages/apps/OplusParts"
   },
   {
