@@ -1,0 +1,53 @@
+diff --git a/build/AndroidBoardCommon.mk b/build/AndroidBoardCommon.mk
+index 29a4efb..8c347ef 100644
+--- a/build/AndroidBoardCommon.mk
++++ b/build/AndroidBoardCommon.mk
+@@ -37,27 +37,27 @@ ALL_DEFAULT_INSTALLED_MODULES += $(FIRMWARE_MOUNT_POINT) \
+ 				 $(DCP_FIRMWARE_MOUNT_POINT) \
+ 				 $(APDP_FIREWHEEL_MOUNT_POINT)
+ 
+-$(FIRMWARE_MOUNT_POINT):
+-	@echo "Creating $(FIRMWARE_MOUNT_POINT)"
+-	@mkdir -p $(TARGET_OUT_VENDOR)/firmware_mnt
+-ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
+-	@ln -sf /vendor/firmware_mnt $(TARGET_ROOT_OUT)/firmware
+-endif
+-
+-$(BT_FIRMWARE_MOUNT_POINT):
+-	@echo "Creating $(BT_FIRMWARE_MOUNT_POINT)"
+-	@mkdir -p $(TARGET_OUT_VENDOR)/bt_firmware
+-ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
+-	@ln -sf /vendor/bt_firmware $(TARGET_ROOT_OUT)/bt_firmware
+-endif
+-
+-$(DSP_MOUNT_POINT):
+-	@echo "Creating $(DSP_MOUNT_POINT)"
+-	@mkdir -p $(TARGET_OUT_VENDOR)/dsp
+-ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
+-	@ln -sf /vendor/dsp $(TARGET_ROOT_OUT)/dsp
+-endif
+-
++#$(FIRMWARE_MOUNT_POINT):
++#	@echo "Creating $(FIRMWARE_MOUNT_POINT)"
++#	@mkdir -p $(TARGET_OUT_VENDOR)/firmware_mnt
++#ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
++#	@ln -sf /vendor/firmware_mnt $(TARGET_ROOT_OUT)/firmware
++#endif
++#
++#$(BT_FIRMWARE_MOUNT_POINT):
++#	@echo "Creating $(BT_FIRMWARE_MOUNT_POINT)"
++#	@mkdir -p $(TARGET_OUT_VENDOR)/bt_firmware
++#ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
++#	@ln -sf /vendor/bt_firmware $(TARGET_ROOT_OUT)/bt_firmware
++#endif
++#
++#$(DSP_MOUNT_POINT):
++#	@echo "Creating $(DSP_MOUNT_POINT)"
++#	@mkdir -p $(TARGET_OUT_VENDOR)/dsp
++#ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
++#	@ln -sf /vendor/dsp $(TARGET_ROOT_OUT)/dsp
++#endif
++#
+ $(PERSIST_MOUNT_POINT):
+ 	@echo "Creating $(PERSIST_MOUNT_POINT)"
+ ifneq ($(TARGET_MOUNT_POINTS_SYMLINKS),false)
