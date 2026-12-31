@@ -23,9 +23,7 @@ from extract_utils_oplus import (
 namespace_imports = [
     'device/oneplus/benz',
     'hardware/oplus',
-    'hardware/pixelworks/interfaces',
-    'hardware/qcom-caf/sm8550',
-    'hardware/qcom-caf/wlan',
+    'hardware/qcom/wlan',
     'vendor/oneplus/benz',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',

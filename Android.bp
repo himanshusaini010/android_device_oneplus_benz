@@ -6,6 +6,14 @@
 soong_namespace {
 }
 
+cc_library_shared {
+    name: "libstdc++_vendor",
+    vendor: true,
+    shared_libs: [
+        "libc++",
+    ],
+}
+
 install_symlink {
     name: "firmware_wlanmdsp.otaupdate_symlink",
     vendor: true,

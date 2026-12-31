@@ -1,7 +1,8 @@
 #
 # SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-FileCopyrightText: Neoteric OS
 # SPDX-License-Identifier: Apache-2.0
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_benz.mk
+    $(LOCAL_DIR)/neoteric_benz.mk

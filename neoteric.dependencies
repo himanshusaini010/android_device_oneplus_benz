@@ -1,0 +1,56 @@
+[
+  {
+    "repository": "crdroidandroid/android_kernel_oneplus_sm8550",
+    "target_path": "kernel/oneplus/sm8550",
+    "remote": "github",
+    "revision": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/android_kernel_oneplus_sm8550-devicetrees",
+    "target_path": "kernel/oneplus/sm8550-devicetrees",
+    "remote": "github",
+    "revision": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/android_kernel_oneplus_sm8550-modules",
+    "target_path": "kernel/oneplus/sm8550-modules",
+    "remote": "github",
+    "revision": "17.0"
+  },
+  {
+    "repository": "himanshusaini010/android_hardware_oplus",
+    "target_path": "hardware/oplus",
+    "remote": "github",
+    "revision": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/android_packages_apps_LunarisDolby",
+    "target_path": "packages/apps/LunarisDolby",
+    "remote": "github",
+    "revision": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_oneplus_dolby",
+    "target_path": "vendor/oneplus/dolby",
+    "remote": "gitlab",
+    "revision": "17.0"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_oneplus_ir",
+    "target_path": "vendor/oneplus/ir",
+    "remote": "gitlab",
+    "revision": "17.0"
+  },
+  {
+    "repository": "himanshusaini010/proprietary_vendor_oneplus_benz",
+    "target_path": "vendor/oneplus/benz",
+    "remote": "github",
+    "revision": "lineage-24.0"
+  },
+  {
+    "repository": "hs0166032/proprietary_vendor_oplus_camera",
+    "target_path": "vendor/oplus/camera",
+    "remote": "gitlab",
+    "revision": "seventeen"
+  }
+]
