@@ -147,6 +147,8 @@ ro.incremental.enable=yes
 ro.hardware.keystore_desede=true
 
 # Media
+# benz is 64-bit only: without this init picks mediaserver32, which does not exist
+ro.mediaserver.64b.enable=true
 debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
 vendor.media.omx=0
