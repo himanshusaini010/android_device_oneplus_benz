@@ -112,6 +112,8 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti \
     android.hardware.boot-service.qti.recovery
 
+$(call soong_config_set,ufsbsg,ufsframework,bsg)
+
 # Camera
 TARGET_BUILD_DEVICE_AS_WEBCAM := true
 $(call inherit-product, vendor/oplus/camera/benz/opluscamera.mk)
@@ -327,8 +329,10 @@ PRODUCT_SHIPPING_API_LEVEL := $(BOARD_SHIPPING_API_LEVEL)
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/oplus \
+    hardware/pixelworks/interfaces \
     hardware/qcom/wlan/qcwcn \
     hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib \
+    vendor/qcom/common/vendor/perf-legacy \
     vendor/qcom/opensource/data-ipa-cfg-mgr
 
 # Storage
